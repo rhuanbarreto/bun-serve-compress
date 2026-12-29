@@ -52,7 +52,10 @@
     "max-lines-per-function": "off",
     "max-statements": "off",
     "max-params": "off",
-    "import/no-nodejs-modules": "off"
+    "import/no-nodejs-modules": "off",
+    "one-var": "off",
+    "unicorn/max-nested-calls": "off",
+    "unicorn/prefer-number-coercion": "off"
   },
   "ignorePatterns": ["dist", "node_modules"],
   "overrides": [
